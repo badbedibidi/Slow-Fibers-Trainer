@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Slow Fibers Trainer</title>
+  <meta name="description" content="Bodyweight circuit training timer that works offline.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c0c0e" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="SF Trainer">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="i18n.js"></script>
+</head>
+<body>
+  <div id="splash" aria-hidden="true"><img src="icons/icon-192.png" alt="" width="112" height="112"><span>Slow Fibers Trainer</span></div>
+  <div id="app">
+    <section id="view-home" class="view"></section>
+    <section id="view-create" class="view" hidden></section>
+    <section id="view-timer" class="view" hidden></section>
+    <section id="view-settings" class="view" hidden></section>
+    <section id="view-history" class="view" hidden></section>
+  </div>
+  <div id="sheet-root"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript><p style="padding:24px;font:18px system-ui">This app needs JavaScript.</p></noscript>
+
+  <script src="schedule.js"></script>
+  <script src="store.js"></script>
+  <script src="audio.js"></script>
+  <script src="en.js"></script>
+  <script src="ui.js"></script>
+  <script src="settings.js"></script>
+  <script src="history.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
